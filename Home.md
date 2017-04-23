@@ -1,4 +1,4 @@
-For a comprehensive user guide have a look in the DOWNLOADS section.
+For a comprehensive user guide have a look in the [docs](https://github.com/steffanv/mcda4arcmap/blob/master/doc/MCDA4ArcMap%20User%20Guide.docx) section (you need to download the document).
 
 The calculations for WLC and OWA are included in several of Dr. Rinner's publications, in particular those with Dr. Jacek Malczewski - see http://www.ryerson.ca/~crinner/publications.html for a list and http://digitalcommons.ryerson.ca/islandora/search/Rinner?type=dismax for open-access downloads.
 
